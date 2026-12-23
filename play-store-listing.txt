@@ -1,0 +1,37 @@
+GOOGLE PLAY STORE LISTING — CNC CARVE CONVERTER
+
+App name: CNC Carve Converter
+Short description (80 characters max): Convert images into STL, DXF, SVG and heightmap files for CNC workflows.
+
+Full description:
+CNC Carve Converter helps you prepare image-based designs for CNC and carving workflows directly on your Android device.
+
+IMPORT AN IMAGE
+Select an image or drawing from your device and use it as the source for your design.
+
+EXPORT YOUR DESIGN
+Create files for different workflows:
+• STL — 3D relief/model output for compatible CAD/CAM software.
+• DXF — 2D vector outlines for profile, pocket and V-carve workflows.
+• SVG — vector output for compatible design software.
+• PNG heightmap — grayscale heightmap for supported relief workflows.
+
+ADJUST AND PREVIEW
+Set design dimensions and adjust conversion options such as detail, contrast, smoothing, threshold and curve simplification. Preview the result before saving.
+
+IMPORTANT CNC SAFETY NOTE
+Generated files are design data, not a guarantee of safe or correct machine operation. Check dimensions, units, geometry, tool selection, stock setup and toolpaths in your CAD/CAM software. Simulate the toolpath and follow your machine manufacturer's safety instructions before machining.
+
+Privacy policy URL: ADD YOUR LIVE GITHUB PAGES URL AFTER PUBLISHING
+Developer/support email: mittal.devyani2808@gmail.com
+Suggested category: Tools
+
+STORE ASSETS CHECKLIST
+- App icon: 512 x 512 PNG, 32-bit, no transparency.
+- Feature graphic: 1024 x 500.
+- At least 2 phone screenshots showing actual app screens.
+- App title, short description and full description.
+- Public HTTPS privacy policy URL.
+- Support email.
+- Complete content rating, target audience, ads and Data Safety declarations accurately.
+- Upload a signed Android App Bundle (.aab), not only the APK.
